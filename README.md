@@ -1,8 +1,4 @@
-# gitactions-prac 
-# This is a practice repository for learning GitHub Actions. It contains workflows that demonstrate how to automate tasks such as building, testing, and deploying code using GitHub Actions.
-# Node.js CI/CD Practice Project
-
-A beginner DevOps project demonstrating automated testing, code quality checks, and dependency security scanning using GitHub Actions.
+A DevOps project demonstrating automated testing, code quality checks, and dependency security scanning using GitHub Actions.
 
 ## Overview
 

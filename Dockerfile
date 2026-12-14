@@ -1,7 +1,7 @@
 # ==========================================
 # STAGE 1: Install production dependencies
 # ==========================================
-FROM node:22-alpine AS dependencies
+FROM node:24-alpine AS dependencies
 
 WORKDIR /app
 
@@ -15,7 +15,7 @@ RUN npm ci --omit=dev
 # ==========================================
 # STAGE 2: Production runtime
 # ==========================================
-FROM node:22-alpine AS runtime
+FROM node:24-alpine AS runtime
 
 WORKDIR /app
 
